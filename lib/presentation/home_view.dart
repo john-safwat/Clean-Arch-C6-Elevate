@@ -35,7 +35,9 @@ class _HomeViewState extends State<HomeView> {
             showDialog(
               context: context,
               builder: (context) {
-                return AlertDialog(title: Text("You have reached 10"));
+                return AlertDialog(title: Text("You have reached 10" , style:Theme.of(context).textTheme.bodySmall!.copyWith(
+                  color: Colors.red
+                ),));
               },
             );
           }

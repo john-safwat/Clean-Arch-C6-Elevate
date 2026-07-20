@@ -41,6 +41,8 @@ dependencies:
   get_it: ^9.2.1
   pretty_dio_logger: ^1.4.0
   injectable:
+  provider:
+  shared_preferences: ^2.5.5
 
 dev_dependencies:
   flutter_test:

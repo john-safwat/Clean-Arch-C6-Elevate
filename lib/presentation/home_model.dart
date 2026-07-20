@@ -9,6 +9,7 @@ import 'package:c6_elevate_clean_arch/domain/use_case/get_banners_use_case.dart'
 import 'package:c6_elevate_clean_arch/domain/use_case/get_categories_use_case.dart';
 import 'package:c6_elevate_clean_arch/presentation/home_events.dart';
 import 'package:c6_elevate_clean_arch/presentation/home_state.dart';
+import 'package:flutter/cupertino.dart';
 import 'package:injectable/injectable.dart';
 
 @injectable
@@ -33,7 +34,7 @@ class HomeBloc extends Cubit<HomeState> {
     }
   }
 
-  Future<void> _loadHomeData(LoadData event) async {
+  Future<void> _loadHomeData(LoadData event ) async {
     emit(
       state.copyWith(
         categories: Resources.loading(),
@@ -46,6 +47,7 @@ class HomeBloc extends Cubit<HomeState> {
     switch (categoriesResponse) {
       case Success<List<CategoryEntity>>():
         {
+          
           emit(
             state.copyWith(
               categories: Resources.success(data: categoriesResponse.data),
@@ -56,7 +58,7 @@ class HomeBloc extends Cubit<HomeState> {
         {
           emit(
             state.copyWith(
-              categories: Resources.error(message: "No Categories"),
+              categories: Resources.error(message: categoriesResponse.error?.message??""),
             ),
           );
         }
