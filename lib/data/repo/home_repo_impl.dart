@@ -33,7 +33,7 @@ class HomeRepoImpl implements HomeRepo {
 
   @override
   Future<ApiResults<List<CategoryEntity>>> getCategories() =>
-      safeCall(() async {
+      safeCall<List<CategoryEntity>>(() async {
         var response = await _commerceApiClient.getCategories();
         return Success(
           _commerceMapper.mapCategoryResponseListToCategoryEntityList(

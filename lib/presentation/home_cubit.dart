@@ -29,7 +29,7 @@ class HomeBloc extends Cubit<HomeState> {
     switch (event) {
       case LoadData():
         {
-          _loadHomeData(event);
+          await _loadHomeData(event);
         }
     }
   }

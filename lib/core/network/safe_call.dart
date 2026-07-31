@@ -7,7 +7,7 @@ import 'package:dio/dio.dart';
 
 Future<ApiResults<T>> safeCall<T>(Future<ApiResults<T>> Function() call) async {
   try {
-    return call();
+    return await call();
   } catch (e) {
     var error = errorParser(e as Exception);
     return Failure(errorParser(e).message, error);

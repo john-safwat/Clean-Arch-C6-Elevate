@@ -9,5 +9,5 @@ class GetBannersUseCase {
 
   const GetBannersUseCase(this._homeRepo);
 
-  Future<ApiResults<List<BannerEntity>>> call() => _homeRepo.getBanners();
+  Future<ApiResults<List<BannerEntity>>> call() async => await _homeRepo.getBanners();
 }
