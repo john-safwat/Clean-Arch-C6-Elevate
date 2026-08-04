@@ -15,6 +15,9 @@ abstract class CommerceApiClient {
   factory CommerceApiClient(Dio dio) = _CommerceApiClient;
 
   @GET("/api/v1/categories")
+
+
+
   Future<CategoriesResponse> getCategories();
 
   @GET("/api/v1/products")
