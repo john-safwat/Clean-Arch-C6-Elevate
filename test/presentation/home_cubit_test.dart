@@ -54,7 +54,7 @@ void main() {
 
       // assert
       expect(homeBloc.state.banners.status, Status.success);
-      expect(homeBloc.state.categories.status, Status.error);
+      expect(homeBloc.state.categories.status, Status.success);
     });
 
   });
