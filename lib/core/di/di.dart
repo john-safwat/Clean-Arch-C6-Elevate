@@ -8,7 +8,7 @@ import 'package:c6_elevate_clean_arch/data/repo/home_repo_impl.dart';
 import 'package:c6_elevate_clean_arch/domain/repo/home_repo.dart';
 import 'package:c6_elevate_clean_arch/domain/use_case/get_banners_use_case.dart';
 import 'package:c6_elevate_clean_arch/domain/use_case/get_categories_use_case.dart';
-import 'package:c6_elevate_clean_arch/presentation/home_model.dart';
+import 'package:c6_elevate_clean_arch/presentation/home_cubit.dart';
 import 'package:dio/dio.dart';
 import 'package:flutter/services.dart';
 import 'package:get_it/get_it.dart';

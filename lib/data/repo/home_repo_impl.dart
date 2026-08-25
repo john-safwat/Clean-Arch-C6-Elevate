@@ -21,6 +21,13 @@ class HomeRepoImpl implements HomeRepo {
     this._commerceApiClient,
   );
 
+
+
+
+
+
+
+
   @override
   Future<ApiResults<List<BannerEntity>>> getBanners() => safeCall(() async {
     var response = await _commerceLocalDatasource.getBanners();
@@ -33,7 +40,7 @@ class HomeRepoImpl implements HomeRepo {
 
   @override
   Future<ApiResults<List<CategoryEntity>>> getCategories() =>
-      safeCall(() async {
+      safeCall<List<CategoryEntity>>(() async {
         var response = await _commerceApiClient.getCategories();
         return Success(
           _commerceMapper.mapCategoryResponseListToCategoryEntityList(
