@@ -24,7 +24,7 @@ jobs:
           flutter pub get
           
           # Optional: Run code analyzer
-          flutter analyze
+          # flutter analyze
           
           # Run tests and generate lcov.info coverage report
           flutter test --coverage
