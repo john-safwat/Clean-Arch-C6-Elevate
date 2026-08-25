@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "731082793935",
+    "project_id": "test-deployment-c3b17",
+    "storage_bucket": "test-deployment-c3b17.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:731082793935:android:5e2a771013ac5e610128ba",
+        "android_client_info": {
+          "package_name": "com.example.c6_elevate_clean_arch2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC7SbkugQKPRtOGf0TFO3srWOZWM5HSrAo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

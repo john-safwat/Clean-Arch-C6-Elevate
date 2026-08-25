@@ -6,7 +6,7 @@ plugins {
 }
 
 android {
-    namespace = "com.example.c6_elevate_clean_arch"
+    namespace = "com.example.c6_elevate_clean_arch2"
     compileSdk = flutter.compileSdkVersion
     ndkVersion = flutter.ndkVersion
 
