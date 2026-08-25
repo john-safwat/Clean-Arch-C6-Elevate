@@ -33,8 +33,8 @@ jobs:
       - name: Install Dependencies
         run: flutter pub get
 
-      - name: Run Build Runner Dependencies
-        run: flutter run build_runner build
+      - name: Run generator
+        run: flutter pub run build_runner build
       # Step 5: Build the release APK binary (add --split-per-abi if desired)
       - name: Build APK
         run: flutter build apk --release
